@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Enciclopedia en español de Bee Swarm Simulator: abejas, campos, equipo, materiales, osos, enemigos y guías.">
+<title>Bee Swarm Encyclopedia</title>
+<style>
+:root{--bg:#0b1220;--panel:#142238;--panel2:#1b2d46;--gold:#f5c451;--text:#eef4ff;--muted:#a9b8cc;--line:#29405d;--green:#8ed6a4}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#0b1220,#10243a);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+header{padding:38px 18px 28px;text-align:center;background:radial-gradient(ellipse at top,#29486a 0%,transparent 65%)}
+.logo{font-size:clamp(2rem,7vw,3.7rem);font-weight:900;letter-spacing:-1.5px;color:var(--gold);text-shadow:0 3px 20px #0008}
+header p{color:var(--muted);margin:5px auto 20px;max-width:680px}
+.search{display:flex;max-width:650px;margin:auto;background:#fff;border-radius:30px;padding:5px;box-shadow:0 8px 30px #0005}
+.search input{flex:1;min-width:0;border:0;outline:0;padding:13px 17px;font-size:1rem;border-radius:30px;color:#172235}
+.search button{border:0;background:#e6ad31;color:#172235;font-weight:bold;border-radius:24px;padding:0 20px;cursor:pointer}
+nav{position:sticky;top:0;z-index:5;background:#0c1728ed;backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:10px;display:flex;gap:8px;overflow-x:auto;justify-content:flex-start}
+nav a{white-space:nowrap;color:var(--text);text-decoration:none;background:var(--panel);padding:7px 12px;border-radius:20px;font-size:.88rem}
+nav a:hover{background:#29486a;color:var(--gold)}
+main{max-width:1050px;margin:24px auto;padding:0 15px}
+.intro{background:linear-gradient(120deg,#1b3551,#142238);border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:20px}
+h2{color:var(--gold);font-size:1.55rem;margin:0 0 12px}
+h3{margin:0 0 6px;color:#fff;font-size:1.08rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:13px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;scroll-margin-top:85px}
+.card p{color:var(--muted);margin:6px 0}
+.tag{display:inline-block;background:#263d59;color:#f7d77d;border-radius:20px;padding:2px 9px;font-size:.76rem;margin:3px 3px 3px 0}
+section{margin:26px 0;scroll-margin-top:75px}
+ul{padding-left:20px;color:var(--muted);margin:8px 0}
+li{margin:4px 0}
+.note{border-left:3px solid var(--gold);padding:10px 13px;background:#1c2c40;border-radius:5px;color:var(--muted);margin-top:14px}
+footer{text-align:center;color:var(--muted);padding:30px 15px;border-top:1px solid var(--line);margin-top:35px}
+.hidden{display:none!important}
+a{color:#f5d27b}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">🐝 Bee Swarm Encyclopedia</div>
+  <p>Tu guía en español para conocer abejas, campos, objetos, misiones y secretos de Bee Swarm Simulator.</p>
+  <div class="search"><input id="buscar" type="search" placeholder="Buscar abejas, campos, objetos..." aria-label="Buscar en la enciclopedia"><button onclick="buscar()">Buscar</button></div>
+</header>
+<nav>
+<a href="#abejas">🐝 Abejas</a><a href="#campos">🌻 Campos</a><a href="#equipo">🎒 Equipo</a><a href="#materiales">🧪 Materiales</a><a href="#osos">🐻 Osos</a><a href="#enemigos">👾 Enemigos</a><a href="#amuletos">💎 Amuletos</a><a href="#guias">📚 Guías</a>
+</nav>
+<main>
+<div class="intro">
+<h2>Bienvenido, apicultor</h2>
+<p>Explora las secciones para aprender cómo funciona el juego, preparar tu equipo y avanzar. Usa el buscador para encontrar palabras dentro de las fichas.</p>
+<div class="note">Aviso: Bee Swarm Simulator puede recibir actualizaciones. Las estadísticas, precios, requisitos y recompensas pueden cambiar; comprueba siempre los valores actuales dentro del juego.</div>
+</div>
+
+<section id="abejas">
+<h2>🐝 Todas las abejas y sus habilidades</h2>
+<div class="grid">
+<div class="card"><h3>Tipos de rareza</h3><span class="tag">Basic</span><span class="tag">Rare</span><span class="tag">Epic</span><span class="tag">Legendary</span><span class="tag">Mythic</span><span class="tag">Event</span><p>La rareza ayuda a identificar la categoría de una abeja. Las abejas también pueden tener una versión Gifted, que aporta una bonificación especial.</p></div>
+<div class="card"><h3>Habilidades de abeja</h3><p>Las habilidades se activan mediante fichas que aparecen durante la recolección o el combate. Pueden ayudar a reunir polen, convertir miel, atacar o dar bonificaciones.</p></div>
+<div class="card"><h3>Abejas de apoyo</h3><p>Algunas habilidades generan fichas, aceleran la recolección, aumentan la capacidad o mejoran la conversión. Combina habilidades según tu objetivo.</p></div>
+<div class="card"><h3>Abejas de combate</h3><p>Las abejas con ataque ayudan contra enemigos y jefes. El daño y la utilidad dependen de la abeja, su nivel y sus habilidades.</p></div>
+<div class="card"><h3>Abejas de evento</h3><p>Son abejas especiales que se consiguen mediante métodos propios del juego. Revisa sus requisitos actuales antes de gastar recursos.</p></div>
+<div class="card"><h3>Gifted y vínculo</h3><p>Subir el vínculo puede aumentar el nivel de una abeja. Una abeja Gifted aporta una bonificación de colmena; evita duplicar tipos Gifted si buscas variedad de bonificaciones.</p></div>
+</div>
+<div class="note">Esta sección es una guía general de habilidades. Consulta la descripción de cada abeja dentro del juego para su habilidad exacta y sus valores actuales.</div>
+</section>
+
+<section id="campos">
+<h2>🌻 Campos y sus características</h2>
+<div class="grid">
+<div class="card"><h3>Campos de inicio</h3><p>Sunflower Field, Dandelion Field y Mushroom Field son zonas tempranas para recolectar polen y completar misiones.</p></div>
+<div class="card"><h3>Campos de trébol y azul</h3><p>Clover Field, Blue Flower Field y Bamboo Field ofrecen polen de sus flores y pueden favorecer distintas estrategias de colmena.</p></div>
+<div class="card"><h3>Campos rojos</h3><p>Strawberry Field, Rose Field y Pepper Patch son opciones importantes para recolectar polen rojo.</p></div>
+<div class="card"><h3>Campos azules</h3><p>Pineapple Patch, Stump Field, Coconut Field y otros campos pueden ser útiles para estrategias centradas en polen azul. Algunos requieren acceso especial.</p></div>
+<div class="card"><h3>Campos mixtos y especiales</h3><p>Pine Tree Forest, Pumpkin Patch, Mountain Top Field y otros campos ofrecen diferentes flores, enemigos o condiciones.</p></div>
+<div class="card"><h3>Cómo elegir un campo</h3><p>Ten en cuenta el color de tu colmena, las misiones activas, las bonificaciones del campo, los aspersores y el equipo que utilizas.</p></div>
+</div>
+</section>
+
+<section id="equipo">
+<h2>🎒 Mochilas, herramientas y equipo</h2>
+<div class="grid">
+<div class="card"><h3>Recolectores</h3><p>Las herramientas recolectan polen. Compara su capacidad de recolección, precio y requisitos antes de comprar una mejora.</p></div>
+<div class="card"><h3>Mochilas y recipientes</h3><p>Guardan el polen mientras recolectas. Una mayor capacidad reduce la frecuencia con la que necesitas convertir polen en miel.</p></div>
+<div class="card"><h3>Protectores y botas</h3><p>El equipo puede aportar capacidad, velocidad, conversión y bonificaciones de recolección. Revisa las estadísticas que aparecen en cada objeto.</p></div>
+<div class="card"><h3>Máscaras</h3><p>Las máscaras ofrecen bonificaciones y pueden especializarse en distintos estilos de juego. Elige una que combine con tu colmena y tus objetivos.</p></div>
+<div class="card"><h3>Paracaídas y planeadores</h3><p>Ayudan a desplazarte por el mapa y alcanzar lugares. Aprende las rutas para moverte con eficiencia.</p></div>
+<div class="card"><h3>Aspersores</h3><p>Riegan flores y ayudan a mantener su crecimiento. Colócalos en zonas donde recolectas con frecuencia.</p></div>
+</div>
+</section>
+
+<section id="materiales">
+<h2>🧪 Materiales, ingredientes y recetas</h2>
+<div class="grid">
+<div class="card"><h3>Gumdrops</h3><p>Objeto consumible relacionado con el Goo. Se utiliza en distintas mecánicas y recetas del juego.</p></div>
+<div class="card"><h3>Glitter</h3><p>Material especial que puede intervenir en recetas y aportar efectos temporales según la mecánica del juego.</p></div>
+<div class="card"><h3>Enzymes y Oil</h3><p>Materiales de elaboración usados en diferentes recetas de equipo y consumibles.</p></div>
+<div class="card"><h3>Red Extract y Blue Extract</h3><p>Extractos asociados a los colores rojo y azul. Se utilizan para fabricar objetos y consumibles.</p></div>
+<div class="card"><h3>Micro-Converters</h3><p>Permiten convertir polen en miel de forma rápida. Guárdalos para momentos en los que te convenga convertir sin volver a la colmena.</p></div>
+<div class="card"><h3>Cómo revisar recetas</h3><p>Consulta la máquina o tienda correspondiente dentro del juego para ver ingredientes y cantidades actualizadas. Reúne materiales antes de fabricar.</p></div>
+</div>
+</section>
+
+<section id="osos">
+<h2>🐻 Osos, misiones y recompensas</h2>
+<div class="grid">
+<div class="card"><h3>Black Bear</h3><p>Da misiones de progreso y ayuda a aprender las bases de la recolección y la conversión.</p></div>
+<div class="card"><h3>Mother Bear</h3><p>Sus misiones enseñan sobre el cuidado y crecimiento de las abejas, incluyendo el vínculo.</p></div>
+<div class="card"><h3>Science Bear</h3><p>Ofrece misiones de investigación que pueden requerir recolectar polen, usar objetos o completar tareas específicas.</p></div>
+<div class="card"><h3>Panda Bear</h3><p>Sus misiones se relacionan con el combate y derrotar enemigos.</p></div>
+<div class="card"><h3>Brown Bear y otros osos</h3><p>Varios osos entregan cadenas de misiones y recompensas. Lee los requisitos de cada misión antes de comenzar.</p></div>
+<div class="card"><h3>Recompensas</h3><p>Las recompensas pueden incluir miel, objetos, materiales, tickets u otros recursos. La recompensa depende de la misión.</p></div>
+</div>
+</section>
+
+<section id="enemigos">
+<h2>👾 Enemigos y jefes</h2>
+<div class="grid">
+<div class="card"><h3>Enemigos comunes</h3><p>Los enemigos aparecen en zonas determinadas y pueden dejar recompensas al ser derrotados. Aprende sus tiempos de reaparición observando el juego.</p></div>
+<div class="card"><h3>Ladybug y Rhino Beetle</h3><p>Enemigos tempranos útiles para practicar el combate y conseguir recompensas básicas.</p></div>
+<div class="card"><h3>Werewolf y Spider</h3><p>Enemigos de mayor dificultad. Lleva abejas con buen ataque y mantente atento a tu salud.</p></div>
+<div class="card"><h3>Mantis y Scorpion</h3><p>Pueden aparecer en campos concretos. Ajusta tu estrategia al tipo de enemigo y al espacio disponible.</p></div>
+<div class="card"><h3>Jefes</h3><p>Algunos encuentros especiales requieren preparación, buen nivel de abejas y coordinación de habilidades.</p></div>
+<div class="card"><h3>Preparación para combatir</h3><p>Sube el nivel de tus abejas, lleva objetos útiles y recoge fichas de habilidad. No olvides revisar cuándo vuelve a estar disponible cada encuentro.</p></div>
+</div>
+</section>
+
+<section id="amuletos">
+<h2>💎 Amuletos y bonificaciones</h2>
+<div class="grid">
+<div class="card"><h3>Star Amulet</h3><p>Se obtiene mediante el sistema de Star Hall. Sus bonificaciones pueden influir mucho en tu estilo de juego.</p></div>
+<div class="card"><h3>Moon Amulet</h3><p>Un amuleto que aporta bonificaciones. Comprueba sus estadísticas y requisitos dentro del juego.</p></div>
+<div class="card"><h3>Ant Amulet</h3><p>Se relaciona con el desafío de hormigas. Sus estadísticas varían según el resultado obtenido.</p></div>
+<div class="card"><h3>Shell Amulet</h3><p>Se consigue mediante el sistema asociado a la zona de Stump Snail. Revisa sus bonificaciones al obtenerlo.</p></div>
+<div class="card"><h3> amuletos de jefes</h3><p>Algunos desafíos especiales permiten obtener amuletos con bonificaciones. Compara sus estadísticas antes de decidir cuál conservar.</p></div>
+<div class="card"><h3>Cómo comparar</h3><p>Prioriza estadísticas útiles para tu colmena, como conversión, capacidad, polen por color, ataque o bonificaciones de campo.</p></div>
+</div>
+</section>
+
+<section id="guias">
+<h2>📚 Guías para principiantes y avanzados</h2>
+<div class="grid">
+<div class="card"><h3>Principiante</h3><ul><li>Completa misiones de los osos.</li><li>Consigue abejas variadas.</li><li>Mejora herramienta y mochila cuando puedas.</li><li>Aprende a convertir polen en miel.</li><li>Derrota enemigos que puedas manejar.</li></ul></div>
+<div class="card"><h3>Progreso intermedio</h3><ul><li>Mejora el nivel y vínculo de tus abejas.</li><li>Reúne materiales para recetas.</li><li>Desbloquea nuevos campos.</li><li>Optimiza tus rutas de recolección.</li><li>Completa misiones de varias cadenas.</li></ul></div>
+<div class="card"><h3>Avanzado</h3><ul><li>Especializa la colmena según tu objetivo.</li><li>Compara amuletos y bonificaciones.</li><li>Planifica consumibles y potenciadores.</li><li>Coordina habilidades y fichas.</li><li>Organiza sesiones de farmeo por campo.</li></ul></div>
+<div class="card"><h3>Consejos generales</h3><ul><li>No gastes todos tus materiales sin revisar recetas futuras.</li><li>Lee las bonificaciones de cada objeto.</li><li>Usa los potenciadores cuando puedas aprovecharlos.</li><li>Consulta las misiones activas con frecuencia.</li></ul></div>
+</div>
+</section>
+<div class="note">Proyecto de fans, sin afiliación oficial con Roblox ni con los creadores de Bee Swarm Simulator. Los nombres de juego se mantienen para facilitar su búsqueda.</div>
+</main>
+<footer>🐝 Bee Swarm Encyclopedia · Guía comunitaria en español<br>Información sujeta a cambios por actualizaciones del juego.</footer>
+<script>
+function buscar(){
+ const q=document.getElementById('buscar').value.trim().toLocaleLowerCase('es');
+ const cards=[...document.querySelectorAll('.card')];
+ cards.forEach(c=>c.classList.toggle('hidden',q!==''&&!c.innerText.toLocaleLowerCase('es').includes(q)));
+ document.querySelectorAll('section').forEach(s=>{
+   const visibles=[...s.querySelectorAll('.card')].some(c=>!c.classList.contains('hidden'));
+   s.classList.toggle('hidden',q!==''&&!visibles);
+ });
+}
+document.getElementById('buscar').addEventListener('input',buscar);
+</script>
+</body>
+</html>
